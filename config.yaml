@@ -1,0 +1,60 @@
+# Crypto Day Trader Configuration
+
+trading:
+  # Maximum amount per trade in USD
+  max_trade_amount: 1000.0
+  
+  # Minimum trade amount in USD
+  min_trade_amount: 50.0
+  
+  # Maximum percentage of portfolio per trade
+  max_position_size_pct: 10.0
+  
+  # Stop loss percentage
+  stop_loss_pct: 2.0
+  
+  # Take profit percentage
+  take_profit_pct: 5.0
+  
+  # Trading pairs to monitor
+  trading_pairs:
+    - LTC/USDT
+    - XMR/USDT
+  
+  # Risk tolerance: low, medium, high
+  risk_tolerance: medium
+
+analysis:
+  # Time intervals for analysis (in minutes)
+  timeframes:
+    - 15  # 15 minutes
+    - 60  # 1 hour
+    - 240 # 4 hours
+  
+  # Technical indicators to use
+  indicators:
+    rsi_period: 14
+    macd_fast: 12
+    macd_slow: 26
+    macd_signal: 9
+    bb_period: 20
+    bb_std: 2
+    volume_ma_period: 20
+  
+  # AI model settings
+  ai:
+    provider: openai  # openai, anthropic, local
+    model: gpt-4
+    temperature: 0.3
+    max_tokens: 2000
+
+alerts:
+  # Alert thresholds
+  strong_buy_threshold: 0.7
+  buy_threshold: 0.6
+  sell_threshold: 0.4
+  strong_sell_threshold: 0.3
+  
+  # Enable notifications
+  enable_console: true
+  enable_file: true
